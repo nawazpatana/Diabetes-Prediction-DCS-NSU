@@ -6,7 +6,7 @@ FROM continuumio/miniconda3:latest
 WORKDIR /app
 
 # Copy the requirements file and install dependencies
-#COPY requirements.txt .
+COPY requirements.txt .
 #RUN pip install --no-cache-dir -r requirements.txt
 
 # Copy the application code and the serialized model/scaler files
